@@ -230,6 +230,6 @@ vì có thể tạo lại bằng các lệnh npm.
 
 Frontend & Web Deployment
 
-Developed by UET Students
+Developed by Team 6 Teamwork RCUET
 
 </div>
