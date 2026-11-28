@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./public/logo-uet.jpg" width="100" alt="UET Logo"/>
+<img src="./public/logo-uet.png" width="100" alt="UET Logo"/>
 
 # UET CHATBOT — FRONTEND
 
